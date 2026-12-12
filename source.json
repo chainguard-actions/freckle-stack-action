@@ -1,6 +1,16 @@
 {
   "owner": "freckle",
   "repo": "stack-action",
-  "version": "",
-  "url": "https://github.com/freckle/stack-action"
+  "version": "v5.8.1",
+  "commit_sha": "2a8fe6c73ecb96bb500d77054a5e242713f2ba7c",
+  "url": "https://github.com/freckle/stack-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/freckle/stack-action/v5.8.1/sha256-6054a4c67a1114343d5b3d48f1e0ac92f3c10a298ef7d8368e392f1ff008f0d9.tar.gz",
+    "sha256": "6054a4c67a1114343d5b3d48f1e0ac92f3c10a298ef7d8368e392f1ff008f0d9",
+    "size_bytes": 563423
+  }
 }
